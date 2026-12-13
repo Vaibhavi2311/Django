@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Contact Us{% endblock title %}
+{% block body%}
+<div class="container-fluid">
+    <img src="https://media.istockphoto.com/id/1168945108/photo/close-up-image-of-male-hands-using-smartphone-with-icon-telephone-email-mobile-phone-and.jpg?s=612x612&w=0&k=20&c=aVojLzP1n3XNxuRdy7Pqdzo6OyRAVanOWDUWjbu3R8Q=" width="100%" height="400px" alt="Contact Us">
+</div>
+<h2 class="text-center">Contact Us</h2>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <h2 class="text-center mb-4">Registration Form</h2>
+
+            <form class="container mt-4" method="POST" action="/contact">
+                {% csrf_token %}
+
+        <label class="form-label">Name</label>
+        <input type="text" class="form-control mb-3" id="name" name="name" placeholder="Enter your name">
+
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control mb-3" id="email" name="email"   placeholder="Enter your email">
+
+        <label class="form-label">Phone</label>
+        <input type="tel" class="form-control mb-3" id="phone" name="phone" placeholder="Enter your phone number">
+
+        <label class="form-label">Description</label>
+        <textarea class="form-control mb-3" id="desc" name="desc" rows="3" placeholder="Enter description"></textarea>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+
+    </form>
+        </div>
+    </div>
+</div>
+
+{%endblock body%}
